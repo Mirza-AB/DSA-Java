@@ -1,3 +1,5 @@
+package Arrays;
+
 import java.lang.reflect.Array;
 import java.util.*;
 
@@ -43,8 +45,8 @@ public class ArrayProblemsHard {
 //        int[] arr = {40, 25,19, 12, 9, 6, 2};
 //        reversePairs(arr);
 
-//        int[] arr = {1,2,-3,-3,-1,4};
-//        maxProductSubArr(arr);
+        int[] arr = {1,2,-3,-3,-1,4};
+        maxProductSubArr(arr);
     }
 
     //given row and col number, print the element n-1cr-1 is the formula
