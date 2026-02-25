@@ -1,10 +1,9 @@
-import java.util.ArrayList;
-import java.util.List;
+package Recursion;
 
 public class Recursion {
     public static void main(String[] args) {
         //pName(5);
-        //p1ToN(5);
+//        p1ToN(5);
         //pNto1(5);
         //System.out.println(sumOfN(3));
         //System.out.println(fact(5));
@@ -32,7 +31,6 @@ public class Recursion {
 
     private static void p1ToN(int n)
     {
-
         if(n<1)
             return;
 
@@ -42,7 +40,6 @@ public class Recursion {
 
     private static void pNto1(int n)
     {
-
         if(n<1)
             return;
 
