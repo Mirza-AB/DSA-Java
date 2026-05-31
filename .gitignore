@@ -4,6 +4,11 @@ out/
 !**/src/test/**/out/
 .kotlin
 *.iml
+.idea/*
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
 
 
 ### Eclipse ###
