@@ -86,7 +86,7 @@ public class LLHardProblems
             Node kthNode = findKthNode(temp, k);
             if(kthNode == null)
             {
-                if(preNode!=null) preNode .next = temp;
+                if(preNode!=null) preNode.next = temp;
                 break;
             }
 
